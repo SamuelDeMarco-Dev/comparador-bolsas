@@ -1,0 +1,27 @@
+{
+  "aluno": {
+    "nome": "Ana Paula Ferreira",
+    "cpf": "333.333.333-33"
+  },
+  "grupo_familiar": [
+    {
+      "nome": "Carlos Ferreira",
+      "cpf": "444.444.444-44",
+      "parentesco": "Pai",
+      "renda_mensal_declarada": 1500.00,
+      "possui_vinculo_emprego": false
+    },
+    {
+      "nome": "Ana Paula Ferreira",
+      "cpf": "333.333.333-33",
+      "parentesco": "Próprio",
+      "renda_mensal_declarada": 0.00,
+      "possui_vinculo_emprego": false
+    }
+  ],
+  "patrimonio_declarado": {
+    "possui_imovel": false,
+    "possui_veiculo": false,
+    "valor_total_declarado": 0.00
+  }
+}

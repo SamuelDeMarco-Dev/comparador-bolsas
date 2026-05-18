@@ -1,0 +1,34 @@
+{
+  "aluno": {
+    "nome": "Pedro Silva",
+    "cpf": "000.000.000-00"
+  },
+  "grupo_familiar": [
+    {
+      "nome": "João Silva",
+      "cpf": "111.111.111-11",
+      "parentesco": "Pai",
+      "renda_mensal_declarada": 2500.00,
+      "possui_vinculo_emprego": true
+    },
+    {
+      "nome": "Maria Silva",
+      "cpf": "222.222.222-22",
+      "parentesco": "Mãe",
+      "renda_mensal_declarada": 1800.00,
+      "possui_vinculo_emprego": false
+    },
+    {
+      "nome": "Pedro Silva",
+      "cpf": "000.000.000-00",
+      "parentesco": "Próprio",
+      "renda_mensal_declarada": 0.00,
+      "possui_vinculo_emprego": false
+    }
+  ],
+  "patrimonio_declarado": {
+    "possui_imovel": false,
+    "possui_veiculo": true,
+    "valor_total_declarado": 30000.00
+  }
+}

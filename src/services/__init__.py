@@ -1,0 +1,4 @@
+from .pdf_text_service import extrair_texto_pdf, processar_documento
+from .document_classifier import classificar_documento
+from .comparison_service import processar_analise
+from .report_service import gerar_relatorio_json
